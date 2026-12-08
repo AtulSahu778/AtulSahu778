@@ -1,6 +1,7 @@
 # **👋 Hi, I'm Atul Sahu** | Developer(**IN**)
 
-<img width="929" height="581" alt="Screenshot 2026-11-10 104942" src="https://github.com/user-attachments/assets/97c8a832-87bc-4a53-8be2-fe8ab9bc0369" />
+<img width="959" height="447" alt="Screenshot 2026-12-08 103546" src="https://github.com/user-attachments/assets/f54baa4a-098d-4285-bf5b-bb9bbf963362" />
+
 
 
 
