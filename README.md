@@ -1,6 +1,6 @@
 # Atul Sahu | Software Engineer 🇮🇳
 
-**I build products that people use.** SAP Labs STAAR Scholar.
+**I build products that people use.** SAP Labs STAR Scholar.
 
 <img width="959" height="447" alt="Screenshot of Atul's work" src="https://github.com/user-attachments/assets/f54baa4a-098d-4285-bf5b-bb9bbf963362" />
 
