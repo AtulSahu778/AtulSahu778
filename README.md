@@ -28,18 +28,5 @@
 
 
 </div>
-
----
-
-## 🛠️ Tech Stack:
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,c,cpp,react,redux,nextjs,tailwind,vite&perline=12&theme=dark" alt="Frontend Tech" />
-
-<img src="https://skillicons.dev/icons?i=mongodb,supabase,firebase,postgres,aws,cloudflare,gcp,git,github,vscode,postman,figma&perline=12&theme=dark" alt="Tools and Backend" />
-
-</div>
-
 ---
 
