@@ -16,7 +16,7 @@ An offline-first attendance app that replaces messy spreadsheets and an unreliab
 
 **Built with:** React Native · Expo · Android
 
-[Live preview](https://attendeaseapp.vercel.app) · [Source code](https://github.com/AtulSahu778/attendanceEase) · [Case study](https://www.atulsahu.in/project/attendease)
+[Live preview](https://attendeaseapp.vercel.app) · [Case study](https://www.atulsahu.in/project/attendease)
 
 ### More projects
 - **DescriptAI:** AI product description generator built with OpenAI and Groq APIs ([case study](https://www.atulsahu.in/project/descriptai))
