@@ -4,6 +4,6 @@ software engineer. builder.
 
 - SAP STAR Scholar
 - built [AttendEase](https://attendeaseapp.vercel.app): 560+ users, 148k+ attendance checks
-- also: [DescriptAI](https://descript-ai.vercel.app), SXC-ScholarHub
+- also: [Snatch](https://github.com/AtulSahu778/snatch): A fast, lightweight, 100% on-device Android media downloader
 
-small apps, real users.
+real apps, real users.
