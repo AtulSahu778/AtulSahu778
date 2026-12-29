@@ -3,7 +3,7 @@
 software engineer. builder.
 
 - SAP STAR Scholar
-- built [AttendEase](https://attendeaseapp.vercel.app): 560+ users, 148k+ attendance checks
-- also: [Snatch](https://github.com/AtulSahu778/snatch): A fast, lightweight, 100% on-device Android media downloader
+- built <a href="https://attendeaseapp.vercel.app/" target="_blank" rel="noopener noreferrer">AttendEase</a>: 560+ users, 148k+ attendance checks
+- also: <a href="https://github.com/AtulSahu778/snatch" target="_blank" rel="noopener noreferrer">Snatch</a>: A fast, lightweight, 100% on-device Android media downloader
 
 real apps, real users.
