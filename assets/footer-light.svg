@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="118" viewBox="0 0 1200 118" fill="none">
+  <defs>
+    <linearGradient id="fGrad" x1="0" y1="0" x2="1200" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7f9fc"/>
+      <stop offset="50%" stop-color="#f2f5fa"/>
+      <stop offset="100%" stop-color="#f7f9fc"/>
+    </linearGradient>
+    <linearGradient id="fAccent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2563eb" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="116.5" rx="22" fill="url(#fGrad)" stroke="#dbe2ee" stroke-width="1.5"/>
+  <rect x="240" y="0.75" width="720" height="2" rx="1" fill="url(#fAccent)"/>
+  <text x="600" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a" letter-spacing="-0.6">Let's build something worth shipping.</text>
+  <text x="600" y="84" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#475569" letter-spacing="0.8">atulsahu.in  ·  sahuatul2005@gmail.com  ·  @Ofc_atul</text>
+</svg>

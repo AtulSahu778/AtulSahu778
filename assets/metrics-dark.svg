@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" fill="none">
+  <defs>
+    <linearGradient id="mLine1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="mFill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mLine2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <linearGradient id="mFill2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mLine3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: 560+ Users -->
+  <rect x="0.75" y="0.75" width="382.5" height="174.5" rx="22" fill="#101622" stroke="#222d42" stroke-width="1.5"/>
+  <text x="34" y="44" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#8e9bb5" letter-spacing="1.6">ATTENDEASE  ·  USERS</text>
+  <text x="34" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#f3f6fc" letter-spacing="-2.4">560+</text>
+  <text x="34" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8e9bb5">Active students</text>
+  <path d="M242 126 C262 124, 272 108, 290 105 C308 102, 316 86, 336 80 L356 66 L356 138 L242 138 Z" fill="url(#mFill1)"/>
+  <path d="M242 126 C262 124, 272 108, 290 105 C308 102, 316 86, 336 80 L356 66" stroke="url(#mLine1)" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="356" cy="66" r="4" fill="#34d399"/>
+
+  <!-- Card 2: 148K+ Checks -->
+  <rect x="408.75" y="0.75" width="382.5" height="174.5" rx="22" fill="#101622" stroke="#222d42" stroke-width="1.5"/>
+  <text x="442" y="44" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#8e9bb5" letter-spacing="1.6">ATTENDANCE CHECKS</text>
+  <text x="442" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#f3f6fc" letter-spacing="-2.4">148K+</text>
+  <text x="442" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8e9bb5">Subject projections</text>
+  <path d="M652 128 C670 116, 682 119, 698 100 C714 82, 728 90, 744 74 L764 62 L764 138 L652 138 Z" fill="url(#mFill2)"/>
+  <path d="M652 128 C670 116, 682 119, 698 100 C714 82, 728 90, 744 74 L764 62" stroke="url(#mLine2)" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="764" cy="62" r="4" fill="#60a5fa"/>
+
+  <!-- Card 3: 32K+ Opens -->
+  <rect x="816.75" y="0.75" width="382.5" height="174.5" rx="22" fill="#101622" stroke="#222d42" stroke-width="1.5"/>
+  <text x="850" y="44" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#8e9bb5" letter-spacing="1.6">APP OPENS</text>
+  <text x="850" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#f3f6fc" letter-spacing="-2.4">32K+</text>
+  <text x="850" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8e9bb5">Organic app opens</text>
+  <g transform="translate(1078,64)">
+    <rect x="0" y="48" width="10" height="24" rx="5" fill="#1e293d"/>
+    <rect x="16" y="36" width="10" height="36" rx="5" fill="#1e293d"/>
+    <rect x="32" y="42" width="10" height="30" rx="5" fill="#1e293d"/>
+    <rect x="48" y="24" width="10" height="48" rx="5" fill="#a78bfa" opacity="0.55"/>
+    <rect x="64" y="12" width="10" height="60" rx="5" fill="#a78bfa" opacity="0.8"/>
+    <rect x="80" y="0" width="10" height="72" rx="5" fill="#a78bfa"/>
+  </g>
+</svg>
