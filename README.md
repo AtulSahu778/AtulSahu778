@@ -1,7 +1,6 @@
 ### Hi, I’m Atul 👋
 
-<img width="1196" height="190" alt="image" src="https://github.com/user-attachments/assets/88c6ffbd-59b1-4e52-9c88-ee4fde84ece4" />
-
+<img width="1500" height="500" alt="image" src="https://github.com/user-attachments/assets/80570a8d-e8be-4a0b-b3d1-739c451abf90" />
 
 software engineer.
 
